@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+
+# Environment variables (VERY IMPORTANT)
+.env
+
+# OS files
+.DS_Store
+
+# Streamlit cache
+.streamlit/
+
+# Output files
+*.json
+*.csv
+
+#resumes and cvs
+/generated_resumes
+resume.html
